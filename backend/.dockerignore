@@ -1,0 +1,7 @@
+.git
+.env
+tmp/
+*.md
+
+# Ignore local Docker files
+docker-compose.override.yml
